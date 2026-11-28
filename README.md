@@ -36,7 +36,7 @@ I'm a Computer Engineering student and systems developer interested in the inter
 | [CoreTech Trainee](https://github.com/EdmSouza/Trainee-CoreTech) | Collaborative traffic-light implementation project (fork). | VHDL |
 | [Olympics](https://github.com/EdmSouza/Projeto-Olimpiadas-PI-C-) | Academic project for processing historical Olympic data (fork). | C |
 
-## 03 / Technologies
+## 03 / Technical toolkit
 
 **Programming**
 
@@ -57,7 +57,10 @@ I'm a Computer Engineering student and systems developer interested in the inter
 
 **Hardware & digital systems**
 
-`Verilog` · `VHDL` · `Assembly` · `Computer Architecture`
+![Verilog](https://img.shields.io/badge/Verilog-242424?style=flat-square)
+![VHDL](https://img.shields.io/badge/VHDL-242424?style=flat-square)
+![Assembly](https://img.shields.io/badge/Assembly-242424?style=flat-square)
+![Computer architecture](https://img.shields.io/badge/Computer_Architecture-242424?style=flat-square)
 
 **Tools & ongoing studies**
 
@@ -65,7 +68,7 @@ I'm a Computer Engineering student and systems developer interested in the inter
 ![GitHub](https://img.shields.io/badge/GitHub-242424?style=flat-square&logo=github&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-242424?style=flat-square&logo=docker&logoColor=white)
 
-Currently exploring C++ and databases.
+**Currently studying:** C++, databases, algorithms and digital systems.
 
 ## 04 / Education
 
@@ -80,7 +83,7 @@ Currently exploring C++ and databases.
 
 [![GitHub statistics](https://github-readme-stats.vercel.app/api?username=EdmSouza&show_icons=true&theme=transparent&hide_border=true)](https://github.com/EdmSouza)
 
-[![Languages in public repositories](https://github-readme-stats.vercel.app/api/top-langs/?username=EdmSouza&layout=compact&theme=transparent&hide_border=true)](https://github.com/EdmSouza?tab=repositories)
+[View contribution history](https://github.com/EdmSouza#year-list-container)
 
 </div>
 
