@@ -79,19 +79,20 @@ I'm a Computer Engineering student and systems developer interested in the inter
 
 ## 05 / GitHub activity
 
-<div align="center">
+I use GitHub to document my projects, experiments and academic work across software, hardware and computing.
 
-[![GitHub statistics](https://github-readme-stats.vercel.app/api?username=EdmSouza&show_icons=true&theme=transparent&hide_border=true)](https://github.com/EdmSouza)
-
-[View contribution history](https://github.com/EdmSouza#year-list-container)
-
-</div>
+[Explore my repositories](https://github.com/EdmSouza?tab=repositories) · [View contribution history](https://github.com/EdmSouza#year-list-container)
 
 ## 06 / Connect
 
-Open to conversations about technology, academic projects, and collaboration.
+Open to conversations about technology, academic projects, software, hardware and collaboration.
 
-[Portfolio](https://edsg-portifolio.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/eduardo-souza-guimaraes-467a80372/)
+<div align="center">
+
+[![Portfolio](https://img.shields.io/badge/PORTFOLIO-ESG.-171717?style=for-the-badge&logo=vercel&logoColor=white)](https://edsg-portifolio.vercel.app/)
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-CONNECT-171717?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/eduardo-souza-guimaraes-467a80372/)
+
+</div>
 
 ---
 
