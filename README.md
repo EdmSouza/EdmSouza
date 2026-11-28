@@ -1,33 +1,91 @@
-# 👋 Hi, I'm Eduardo Souza Guimarães  
+<div align="center">
 
-Computer Engineering student at **Federal University of Sergipe (UFS)**  
-Currently learning and building projects with:  
+# ESG.
 
-## 🚀 Tech Stack
-![HTML5](https://img.shields.io/badge/HTML5-000000?style=for-the-badge&logo=html5&logoColor=E34F26)  
-![CSS3](https://img.shields.io/badge/CSS3-000000?style=for-the-badge&logo=css3&logoColor=1572B6)  
-![JavaScript](https://img.shields.io/badge/JavaScript-000000?style=for-the-badge&logo=javascript&logoColor=F7DF1E)  
-![Python](https://img.shields.io/badge/Python-000000?style=for-the-badge&logo=python&logoColor=3776AB)  
-![Java](https://img.shields.io/badge/Java-000000?style=for-the-badge&logo=openjdk&logoColor=ED8B00)  
-![Haskell](https://img.shields.io/badge/Haskell-000000?style=for-the-badge&logo=haskell&logoColor=5D4F85)  
-![C](https://img.shields.io/badge/C-000000?style=for-the-badge&logo=c&logoColor=A8B9CC)
+### EDUARDO SOUZA GUIMARÃES
 
----
+**ENGINEERING · SOFTWARE · HARDWARE**
 
-## 📊 GitHub Stats
-![Eduardo's GitHub stats](https://github-readme-stats.vercel.app/api?username=EdmSouza&show_icons=true&theme=tokyonight&hide_border=true)  
+Computer Engineering student at the Federal University of Sergipe (UFS), Brazil.
 
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=EdmSouza&layout=compact&theme=tokyonight&hide_border=true)  
+[![Portfolio](https://img.shields.io/badge/PORTFOLIO-ESG.-171717?style=for-the-badge)](https://edsg-portifolio.vercel.app/)
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-CONNECT-171717?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/eduardo-souza-guimaraes-467a80372/)
+
+</div>
 
 ---
 
-## 🌱 About Me
-- 🎯 Aspiring software engineer focused on **problem-solving**  
-- 🧠 Exploring different **paradigms** (imperative, OOP, functional)
-- 🤖 Interested in **Artificial Intelligence** and its real-world applications
-- 💡 Passionate about building clean and impactful projects  
+## 01 / About me
+
+I'm a Computer Engineering student and systems developer interested in the intersection of software, hardware, and artificial intelligence. I enjoy turning ideas into practical projects while exploring how computing works, from digital circuits to interactive applications.
+
+- **UFS** — Computer Engineering, 2025–present.
+- **CoreTech** — Projects and Human Resources, academic league focused on hardware and robotics.
+- **DietIA** — Contributing to the development of a collaborative software project.
+- **Current studies** — C++, databases, algorithms and digital systems.
+
+## 02 / Selected projects
+
+| Project | Overview | Technologies |
+| :--- | :--- | :--- |
+| [ESG. Portfolio](https://edsg-portifolio.vercel.app/) | Interactive portfolio with 3D environments, a conceptual processor model, CPU simulator and terminal. | JavaScript · Three.js · GSAP · Vite |
+| DietIA | Collaborative project exploring AI-assisted nutrition and fitness planning. | Software · AI |
+| No Distraction | Personal project exploring intelligent notification prioritization and digital well-being. | Software · AI |
+| [Space Invaders](https://github.com/EdmSouza/Project-SpaceInvaders) | Game inspired by the arcade classic. | JavaScript |
+| CPU / Processor | Academic processor implementation exploring computer architecture. | Verilog |
+| [CoreTech Trainee](https://github.com/EdmSouza/Trainee-CoreTech) | Collaborative traffic-light implementation project (fork). | VHDL |
+| [Olympics](https://github.com/EdmSouza/Projeto-Olimpiadas-PI-C-) | Academic project for processing historical Olympic data (fork). | C |
+
+## 03 / Technologies
+
+**Programming**
+
+![C](https://img.shields.io/badge/C-242424?style=flat-square&logo=c&logoColor=white)
+![Python](https://img.shields.io/badge/Python-242424?style=flat-square&logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/Java-242424?style=flat-square&logo=openjdk&logoColor=white)
+![Go](https://img.shields.io/badge/Go-242424?style=flat-square&logo=go&logoColor=white)
+![Haskell](https://img.shields.io/badge/Haskell-242424?style=flat-square&logo=haskell&logoColor=white)
+
+**Web & interactive development**
+
+![HTML](https://img.shields.io/badge/HTML-242424?style=flat-square&logo=html5&logoColor=white)
+![CSS](https://img.shields.io/badge/CSS-242424?style=flat-square&logo=css&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-242424?style=flat-square&logo=javascript&logoColor=white)
+![Three.js](https://img.shields.io/badge/Three.js-242424?style=flat-square&logo=threedotjs&logoColor=white)
+![GSAP](https://img.shields.io/badge/GSAP-242424?style=flat-square&logo=gsap&logoColor=white)
+![Vite](https://img.shields.io/badge/Vite-242424?style=flat-square&logo=vite&logoColor=white)
+
+**Hardware & digital systems**
+
+`Verilog` · `VHDL` · `Assembly` · `Computer Architecture`
+
+**Tools & ongoing studies**
+
+![Git](https://img.shields.io/badge/Git-242424?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-242424?style=flat-square&logo=github&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-242424?style=flat-square&logo=docker&logoColor=white)
+
+Currently exploring C++ and databases.
+
+## 04 / Education
+
+- **Federal University of Sergipe (UFS)** — Computer Engineering (2025–present).
+- **HarvardX** — Complementary studies in computer science and cybersecurity.
+- **Senac** — Systems development training.
+- **Code.org** — Complementary programming studies.
+
+## 05 / Connect
+
+Open to conversations about technology, academic projects, and collaboration.
+
+[Portfolio](https://edsg-portifolio.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/eduardo-souza-guimaraes-467a80372/)
 
 ---
 
-📫 *Contact me*
-[![Email](https://img.shields.io/badge/Email-000000?style=for-the-badge&logo=gmail&logoColor=white)](mailto:edusougui123@gmail.com)  
+<div align="center">
+
+**ESG. / ENGINEERING. SOFTWARE. HARDWARE.**
+
+*Always learning. Always building.*
+
+</div>
