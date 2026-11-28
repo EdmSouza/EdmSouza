@@ -1,6 +1,6 @@
 <div align="center">
 
-# ESG.
+<img src="assets/esg-banner.svg" alt="ESG. — Engineering. Software. Hardware." width="100%" />
 
 ### EDUARDO SOUZA GUIMARÃES
 
@@ -30,7 +30,7 @@ I'm a Computer Engineering student and systems developer interested in the inter
 | :--- | :--- | :--- |
 | [ESG. Portfolio](https://edsg-portifolio.vercel.app/) | Interactive portfolio with 3D environments, a conceptual processor model, CPU simulator and terminal. | JavaScript · Three.js · GSAP · Vite |
 | DietIA | Collaborative project exploring AI-assisted nutrition and fitness planning. | Software · AI |
-| No Distraction | Personal project exploring intelligent notification prioritization and digital well-being. | Software · AI |
+| [No Distraction](https://github.com/EdmSouza/NoDistraction) | Personal project exploring intelligent notification prioritization and digital well-being. | Software · AI |
 | [Space Invaders](https://github.com/EdmSouza/Project-SpaceInvaders) | Game inspired by the arcade classic. | JavaScript |
 | CPU / Processor | Academic processor implementation exploring computer architecture. | Verilog |
 | [CoreTech Trainee](https://github.com/EdmSouza/Trainee-CoreTech) | Collaborative traffic-light implementation project (fork). | VHDL |
@@ -74,7 +74,17 @@ Currently exploring C++ and databases.
 - **Senac** — Systems development training.
 - **Code.org** — Complementary programming studies.
 
-## 05 / Connect
+## 05 / GitHub activity
+
+<div align="center">
+
+[![GitHub statistics](https://github-readme-stats.vercel.app/api?username=EdmSouza&show_icons=true&theme=transparent&hide_border=true)](https://github.com/EdmSouza)
+
+[![Languages in public repositories](https://github-readme-stats.vercel.app/api/top-langs/?username=EdmSouza&layout=compact&theme=transparent&hide_border=true)](https://github.com/EdmSouza?tab=repositories)
+
+</div>
+
+## 06 / Connect
 
 Open to conversations about technology, academic projects, and collaboration.
 
