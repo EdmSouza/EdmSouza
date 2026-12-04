@@ -29,10 +29,10 @@ I'm a Computer Engineering student and systems developer interested in the inter
 | Project | Overview | Technologies |
 | :--- | :--- | :--- |
 | [ESG. Portfolio](https://edsg-portifolio.vercel.app/) | Interactive portfolio with 3D environments, a conceptual processor model, CPU simulator and terminal. | JavaScript · Three.js · GSAP · Vite |
-| DietIA | Collaborative project exploring AI-assisted nutrition and fitness planning. | Software · AI |
+| [DietIA](https://github.com/Danton-org/DietIA) | Collaborative project exploring AI-assisted nutrition and fitness planning. | Software · AI |
 | [No Distraction](https://github.com/EdmSouza/NoDistraction) | Experimental AI-assisted notification briefing API. | Node.js · Express · Gemini |
 | [Space Invaders](https://github.com/EdmSouza/Project-SpaceInvaders) | Collaborative academic game with Classic and Survivor modes. | JavaScript · Canvas 2D |
-| CPU / Processor | Academic processor implementation exploring computer architecture. | Verilog |
+| [CPU / Processor](https://github.com/EdmSouza/Trainee-CoreTech) | Academic processor implementation exploring computer architecture. | Verilog |
 | [CoreTech Trainee](https://github.com/EdmSouza/Trainee-CoreTech) | Collaborative FPGA traffic-light controller prototype (fork). | Verilog · Quartus II |
 | [Olympics](https://github.com/EdmSouza/Projeto-Olimpiadas-PI-C-) | Academic project for processing historical Olympic data (fork). | C · Gnuplot · Raylib |
 
