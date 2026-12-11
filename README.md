@@ -8,7 +8,7 @@
 
 Computer Engineering student at the Federal University of Sergipe (UFS), Brazil.
 
-[![Organização](https://img.shields.io/badge/Organização-Souza-Devs-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Souza-devs)
+[![Organização](https://img.shields.io/badge/Organização-SouzaDevs-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Souza-devs)
 [![Portfolio](https://img.shields.io/badge/PORTFOLIO-ESG.-171717?style=for-the-badge)](https://edsg-portifolio.vercel.app/)
 [![LinkedIn](https://img.shields.io/badge/LINKEDIN-CONNECT-171717?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/eduardo-souza-guimaraes-467a80372/)
 
